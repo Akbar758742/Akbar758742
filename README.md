@@ -9,6 +9,7 @@ I'm a software developer from Bangladesh who enjoys building scalable web applic
 - 🏗️ Interested in SaaS products, eCommerce, REST APIs, and software architecture
 - 💡 Focused on clean code, maintainability, and continuous learning
 - 📫 Email: [mdakbar758742@gmail.com](mailto:mdakbar758742@gmail.com)
+- 📱 WhatsApp: +880 1814-758742
 
 ---
 
