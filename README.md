@@ -3,14 +3,14 @@
 </p>
 
 <p align="center">
-  <a href="https://portfolio.xevrilon.me/">
+  <a href="https://akbar.xevrilon.me/">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3200&pause=900&color=FF2D20&center=true&vCenter=true&width=620&height=45&lines=I+build+web+applications+with+Laravel;Multi-vendor+eCommerce+and+SaaS+platforms;REST+APIs+for+React+and+Next.js+frontends" alt="I build web applications with Laravel, multi-vendor eCommerce and SaaS platforms, and REST APIs for React and Next.js frontends" />
   </a>
 </p>
 
 <p align="center">
   <a href="https://portfolio.xevrilon.me/"><img src="https://img.shields.io/badge/Portfolio-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Portfolio" /></a>
-  <a href="mailto:mdakbar758742@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="mailto:akbar.mohammed.hossen@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://wa.me/8801814758742"><img src="https://img.shields.io/badge/WhatsApp-128C7E?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
   <a href="https://leetcode.com/u/akbar_758742/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
 </p>
