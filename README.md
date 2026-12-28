@@ -9,10 +9,10 @@
 </p>
 
 <p align="center">
-  <a href="https://akbar.xevrilon.me/"><img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=laravel&logoColor=white" alt="Portfolio" /></a>
-  <a href="mailto:akbar.mohammed.hossen@gmail.com"><img src="https://img.shields.io/badge/Email-2563EB?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://wa.me/8801814758742"><img src="https://img.shields.io/badge/WhatsApp-2563EB?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
-  <a href="https://leetcode.com/u/akbar_758742/"><img src="https://img.shields.io/badge/LeetCode-2563EB?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode" /></a>
+  <a href="https://akbar.xevrilon.me/"><img src="https://img.shields.io/badge/Portfolio-30363D?style=for-the-badge&logo=laravel&logoColor=white" alt="Portfolio" /></a>
+  <a href="mailto:akbar.mohammed.hossen@gmail.com"><img src="https://img.shields.io/badge/Email-30363D?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://wa.me/8801814758742"><img src="https://img.shields.io/badge/WhatsApp-30363D?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
+  <a href="https://leetcode.com/u/akbar_758742/"><img src="https://img.shields.io/badge/LeetCode-30363D?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode" /></a>
 </p>
 
 ## 👋 About me
@@ -32,13 +32,14 @@ I'm a Laravel developer from Bangladesh. I build web applications end to end, fr
   <tr>
     <td width="50%" valign="top">
       <h3>🛍️ DoShop</h3>
-      <p>Multi-vendor marketplace with a public storefront, vendor management and administration with flutter customer APP.</p>
+      <p>Multi-vendor marketplace with a public storefront, vendor management, administration and a Flutter customer app.</p>
       <p>
         <img src="https://img.shields.io/badge/Laravel-475569?style=flat-square&logo=laravel&logoColor=white" alt="Laravel" />
         <img src="https://img.shields.io/badge/MySQL-475569?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
         <img src="https://img.shields.io/badge/JavaScript-475569?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript" />
+        <img src="https://img.shields.io/badge/Flutter-475569?style=flat-square&logo=flutter&logoColor=white" alt="Flutter" />
       </p>
-      <p><a href="https://doshop.xevrilon.me/"><img src="https://img.shields.io/badge/Live%20demo%20%E2%86%92-2563EB?style=for-the-badge" alt="DoShop live demo" /></a></p>
+      <p>🔗 <a href="https://doshop.xevrilon.me/"><b>Live demo</b></a></p>
     </td>
     <td width="50%" valign="top">
       <h3>🧾 BillOS</h3>
@@ -49,7 +50,7 @@ I'm a Laravel developer from Bangladesh. I build web applications end to end, fr
         <img src="https://img.shields.io/badge/TypeScript-475569?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
         <img src="https://img.shields.io/badge/MySQL-475569?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
       </p>
-      <p><a href="https://billos.xevrilon.me/"><img src="https://img.shields.io/badge/Live%20demo%20%E2%86%92-2563EB?style=for-the-badge" alt="BillOS live demo" /></a></p>
+      <p>🔗 <a href="https://billos.xevrilon.me/"><b>Live demo</b></a></p>
     </td>
   </tr>
   <tr>
@@ -61,7 +62,7 @@ I'm a Laravel developer from Bangladesh. I build web applications end to end, fr
         <img src="https://img.shields.io/badge/MySQL-475569?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
         <img src="https://img.shields.io/badge/JavaScript-475569?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript" />
       </p>
-      <p><a href="https://cargotrix.xevrilon.me/"><img src="https://img.shields.io/badge/Live%20demo%20%E2%86%92-2563EB?style=for-the-badge" alt="Cargotrix live demo" /></a></p>
+      <p>🔗 <a href="https://cargotrix.xevrilon.me/"><b>Live demo</b></a></p>
     </td>
     <td width="50%" valign="top">
       <h3>🎓 SchoolHour</h3>
@@ -71,7 +72,7 @@ I'm a Laravel developer from Bangladesh. I build web applications end to end, fr
         <img src="https://img.shields.io/badge/MySQL-475569?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
         <img src="https://img.shields.io/badge/JavaScript-475569?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript" />
       </p>
-      <p><a href="https://schoolhour.xevrilon.me/"><img src="https://img.shields.io/badge/Live%20demo%20%E2%86%92-2563EB?style=for-the-badge" alt="SchoolHour live demo" /></a></p>
+      <p>🔗 <a href="https://schoolhour.xevrilon.me/"><b>Live demo</b></a></p>
     </td>
   </tr>
   <tr>
@@ -84,7 +85,7 @@ I'm a Laravel developer from Bangladesh. I build web applications end to end, fr
         <img src="https://img.shields.io/badge/React-475569?style=flat-square&logo=react&logoColor=white" alt="React" />
         <img src="https://img.shields.io/badge/MySQL-475569?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
       </p>
-      <p><a href="https://airtravels.xevrilon.me/"><img src="https://img.shields.io/badge/Live%20demo%20%E2%86%92-2563EB?style=for-the-badge" alt="Air Travel live demo" /></a></p>
+      <p>🔗 <a href="https://airtravels.xevrilon.me/"><b>Live demo</b></a></p>
     </td>
     <td width="50%" valign="top">
       <h3>📂 More work</h3>
@@ -93,7 +94,7 @@ I'm a Laravel developer from Bangladesh. I build web applications end to end, fr
         • <a href="https://github.com/Akbar758742/repository-pattern-in-laravel">Repository pattern in Laravel</a><br />
         • <a href="https://github.com/Akbar758742/ecom-project">Laravel eCommerce project</a>
       </p>
-      <p><a href="https://akbar.xevrilon.me/projects"><img src="https://img.shields.io/badge/All%20projects%20%E2%86%92-2563EB?style=for-the-badge" alt="All projects" /></a></p>
+      <p>🔗 <a href="https://akbar.xevrilon.me/projects"><b>All projects</b></a></p>
     </td>
   </tr>
 </table>
