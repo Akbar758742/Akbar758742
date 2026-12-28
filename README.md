@@ -32,7 +32,7 @@ I'm a Laravel developer from Bangladesh. I build web applications end to end, fr
   <tr>
     <td width="50%" valign="top">
       <h3>🛍️ DoShop</h3>
-      <p>Multi-vendor marketplace with a public storefront, vendor management and administration.</p>
+      <p>Multi-vendor marketplace with a public storefront, vendor management and administration with flutter customer APP.</p>
       <p>
         <img src="https://img.shields.io/badge/Laravel-475569?style=flat-square&logo=laravel&logoColor=white" alt="Laravel" />
         <img src="https://img.shields.io/badge/MySQL-475569?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
