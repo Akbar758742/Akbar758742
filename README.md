@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://portfolio.xevrilon.me/"><img src="https://img.shields.io/badge/Portfolio-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://akbar.xevrilon.me/"><img src="https://img.shields.io/badge/Portfolio-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Portfolio" /></a>
   <a href="mailto:akbar.mohammed.hossen@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://wa.me/8801814758742"><img src="https://img.shields.io/badge/WhatsApp-128C7E?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
   <a href="https://leetcode.com/u/akbar_758742/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
