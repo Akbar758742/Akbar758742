@@ -92,7 +92,7 @@ I'm a Laravel developer from Bangladesh. I build web applications end to end, fr
         • <a href="https://github.com/Akbar758742/repository-pattern-in-laravel">Repository pattern in Laravel</a><br />
         • <a href="https://github.com/Akbar758742/ecom-project">Laravel eCommerce project</a>
       </p>
-      <p><a href="https://portfolio.xevrilon.me/projects.html"><img src="https://img.shields.io/badge/All%20projects%20%E2%86%92-7A1FA2?style=for-the-badge" alt="All projects" /></a></p>
+      <p><a href="https://akbar.xevrilon.me/projects"><img src="https://img.shields.io/badge/All%20projects%20%E2%86%92-7A1FA2?style=for-the-badge" alt="All projects" /></a></p>
     </td>
   </tr>
 </table>
